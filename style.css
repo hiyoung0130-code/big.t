@@ -1,0 +1,279 @@
+.vbb {
+    background-color: rgb(0, 0, 0);
+    position: absolute;
+    top: 35vh;
+    left: 15vw;
+    width: 60vw;
+    height: 30vh;
+}
+
+.bb {
+    background-color: rgb(0, 0, 0);
+    position: absolute;
+    top: 24vh;
+    right: 20vw;
+    width: 11vw;
+    height: 55vh;
+}
+
+.mb1 {   
+    background-color: rgb(123, 123, 123);
+    position: absolute;
+    top: 10vh;
+    right: 1vw;
+    width: 10vw;
+    height: 30vh;
+}
+
+.mb2 {   
+    background-color: rgb(123, 123, 123);
+    position: absolute;
+    bottom: 5vh;
+    right: 1vw;
+    width: 5vw;
+    height: 50vh;
+}
+
+.mb3 {   
+    background-color: rgb(123, 123, 123);
+    position: absolute;
+    bottom: 5vh;
+    right: 8vw;
+    width: 5vw;
+    height: 50vh;
+}
+
+.dor1 {   
+    background-color: rgb(123, 123, 123);
+    position: absolute;
+    top: 13vh;
+    left: 0vw;
+    width: 10vw;
+    height: 5vh;
+}
+
+.dor2 {   
+    background-color: rgb(123, 123, 123);
+    position: absolute;
+    top: 15vh;
+    left: 0vw;
+    width: 2vw;
+    height: 15vh;
+}
+
+.ch1 {   
+    background-color: rgb(123, 123, 123);
+    position: absolute;
+    bottom: 3vh;
+    left: 5vw;
+    width: 15vw;
+    height: 20vh;
+}
+
+.ch2 {   
+    background-color: rgb(123, 123, 123);
+    position: absolute;
+    bottom: 30vh;
+    left: 2vw;
+    width: 3vw;
+    height: 20vh;
+}
+
+.ch3 {   
+    background-color: rgb(123, 123, 123);
+    position: absolute;
+    top: 1vh;
+    left: 15vw;
+    width: 5vw;
+    height: 9vh;
+}
+
+.ch4 {   
+    background-color: rgb(123, 123, 123);
+    position: absolute;
+    top: 1vh;
+    left: 22vw;
+    width: 5vw;
+    height: 9vh;
+}
+
+.ch5 {   
+    background-color: rgb(123, 123, 123);
+    position: absolute;
+    top: 1vh;
+    left: 29vw;
+    width: 5vw;
+    height: 9vh;
+}
+
+.loch1 {   
+    background-color: rgb(123, 123, 123);
+    position: absolute;
+    top: 0vh;
+    right: 25vw;
+    width: 35vw;
+    height: 5vh;
+}
+
+.loch2 {   
+    background-color: rgb(123, 123, 123);
+    position: absolute;
+    bottom: 0vh;
+    right: 30vw;
+    width: 45vw;
+    height: 3vh;
+}
+.po {   
+    background-color: rgb(123, 123, 123);
+    position: absolute;
+    bottom: 4vh;
+    left: 25vw;
+    width: 20vw;
+    height: 2vh;
+}
+
+
+
+
+
+
+
+
+
+@media screen and (max-width: 900px) {    
+    .vbb {
+        background-color :  rgb(0, 0, 0);
+        position :  absolute;
+        left :  35vw;
+        top :  15vh;
+        height :  70vh;
+        width :  30vw;
+    }
+
+    .bb {
+        background-color :  rgb(0, 0, 0);
+        position :  absolute;
+        left :  24vw;
+        top :  15vh;
+        height :  11vh;
+        width :  55vw;
+    }
+
+    .mb1 {   
+        background-color : rgb(123, 123, 123);
+        position :  absolute;
+        left :  10vw;
+        top :  1vh;
+        height :  10vh;
+        width :  30vw;
+    }
+
+    .mb2 {   
+        background-color : rgb(123, 123, 123);
+        position :  absolute;
+        right :  5vw;
+        top :  1vh;
+        height :  5vh;
+        width :  50vw;
+    }
+
+    .mb3 {   
+        background-color : rgb(123, 123, 123);
+        position :  absolute;
+        right :  5vw;
+        top :  8vh;
+        height :  5vh;
+        width :  50vw;
+    }
+
+    .dor1 {   
+        background-color : rgb(123, 123, 123);
+        position :  absolute;
+        left :  10vw;
+        top :  90vh;
+        height :  10vh;
+        width :  5vw;
+    }
+
+    .dor2 {   
+        background-color : rgb(123, 123, 123);
+        position :  absolute;
+        left :  15vw;
+        top :  98vh;
+        height :  2vh;
+        width :  15vw;
+    }
+
+    .ch1 {   
+        background-color : rgb(123, 123, 123);
+        position :  absolute;
+        left :  80vw;
+        top :  80vh;
+        height :  17vh;
+        width :  15vw;
+    }
+
+    .ch2 {   
+        background-color : rgb(123, 123, 123);
+        position :  absolute;
+        left :  50vw;
+        top :  97vh;
+        height :  3vh;
+        width :  20vw;
+    }
+
+    .ch3 {   
+        background-color : rgb(123, 123, 123);
+        position :  absolute;
+        left :  1vw;
+        top :  60vh;
+        height :  7vh;
+        width :  9vw;
+    }
+
+    .ch4 {   
+        background-color : rgb(123, 123, 123);
+        position :  absolute;
+        left :  1vw;
+        top :  70vh;
+        height :  7vh;
+        width :  9vw;
+    }
+
+    .ch5 {   
+        background-color : rgb(123, 123, 123);
+        position :  absolute;
+        left :  1vw;
+        top :  80vh;
+        height :  7vh;
+        width :  9vw;
+    }
+
+    .loch1 {   
+        background-color : rgb(123, 123, 123);
+        position :  absolute;
+        left :  0vw;
+        top :  17vh;
+        height :  35vh;
+        width :  5vw;
+    }
+
+    .loch2 {   
+        background-color : rgb(123, 123, 123);
+        position :  absolute;
+        top :  20vw;
+        right :  0vh;
+        height :  45vh;
+        width :  3vw;
+    }
+
+    .po {   
+        background-color : rgb(123, 123, 123);
+        position :  absolute;
+        left :  94vw;
+        top :  51.4vh;
+        height :  20vh;
+        width :  2vw;
+    }
+
+}
